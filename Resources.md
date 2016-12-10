@@ -3,8 +3,8 @@
 1. Wes Bos
   1. [JS 30days](https://javascript30.com/) [free]
   1. [ES6](https://es6.io/) [paid]
-  1. [React](https://reactforbeginners.com/) [free]
-  1. [Redux](https://reactforbeginners.com/) [paid]
+  1. [React](https://reactforbeginners.com/) [paid]
+  1. [Redux](https://learnredux.com/) [free]
   1. [Flexbox](http://flexbox.io/) [free]
   1. [Command Line](http://commandlinepoweruser.com/) [free]
   1. [Markdown](http://masteringmarkdown.com/) [free]
