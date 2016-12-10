@@ -1,0 +1,22 @@
+#Courses
+
+1. Wes Bos
+  1. [JS 30days](https://javascript30.com/) [free]
+  1. [ES6](https://es6.io/) [paid]
+  1. [React](https://reactforbeginners.com/) [free]
+  1. [Redux](https://reactforbeginners.com/) [paid]
+  1. [Flexbox](http://flexbox.io/) [free]
+  1. [Command Line](http://commandlinepoweruser.com/) [free]
+  1. [Markdown](http://masteringmarkdown.com/) [free]
+1. Egg Head
+1. Frontend Masters
+1. Watch Me Code
+1. [Watch & Code - Practical JS](https://watchandcode.com/p/practical-javascript)
+
+#Tutorials
+
+1. [FullStack React Book](https://www.fullstackreact.com/)
+1. [FullStack React - 30 Days](https://www.fullstackreact.com/30-days-of-react/)
+
+
+#Videos
