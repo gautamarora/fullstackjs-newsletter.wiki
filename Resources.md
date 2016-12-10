@@ -8,6 +8,7 @@
   1. [Flexbox](http://flexbox.io/) [free]
   1. [Command Line](http://commandlinepoweruser.com/) [free]
   1. [Markdown](http://masteringmarkdown.com/) [free]
+1. [React Training - Fundamentals](https://online.reacttraining.com/p/reactjsfundamentals)
 1. Egg Head
 1. Frontend Masters
 1. Watch Me Code
@@ -17,7 +18,7 @@
 #Books
 
 1. [You Dont Know JS](https://github.com/getify/You-Dont-Know-JS)
-1. [FullStack React - Book](https://www.fullstackreact.com/)
+1. [FullStack React](https://www.fullstackreact.com/)
 1. [Understanding ES6](https://github.com/nzakas/understandinges6)
 1. [80/20 Guide to ES6 Generators](http://es2015generators.com/)
 
