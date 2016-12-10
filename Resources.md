@@ -12,6 +12,7 @@
 1. Frontend Masters
 1. Watch Me Code
 1. [Watch & Code - Practical JS](https://watchandcode.com/p/practical-javascript)
+1. [Code For Startup - Build Startup Clones](https://code4startup.com/)
 
 #Tutorials
 
