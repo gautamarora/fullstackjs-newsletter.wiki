@@ -36,7 +36,7 @@
 #Tutorials
 
 1. [FullStack React - 30 Days](https://www.fullstackreact.com/30-days-of-react/)
-1. [JS Stack from Scratch](https://github.com/verekia/js-stack-from-scratch_
+1. [JS Stack from Scratch](https://github.com/verekia/js-stack-from-scratch)
 
 
 #Videos
